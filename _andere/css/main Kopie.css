@@ -1,0 +1,209 @@
+@charset "utf-8";
+/* CSS Document */
+
+body {
+	width: 100%;
+	margin: 0px;
+	padding: 0px;
+	font-family: 'Exo 2', sans-serif;
+	background-color: #222;
+	color: #555;
+	}
+	
+	
+a:link {
+	text-decoration: none;
+	text-underline: none;
+	color: #333;
+	}
+a {
+	color: #333;
+	}
+	
+header {
+	max-width: 340px;
+	margin: 10px 10px 4px 10px;
+	text-align: center;
+	background-color: #A3ACB8;
+	padding: 10px 0 10px 0;
+	box-shadow: 0px 0px 10px 0.8px #777;	
+	}
+
+header #shutarea img.shutdown {
+	float: right;
+	width: 30px;
+	margin: -25px 5px 0 0;
+	}
+
+/*header #shutarea img:hover #shutmenue {
+	opacity: 1;
+	display: inline;
+	} 
+
+header #shutmenue {
+	opacity: 0;
+	display: none;
+	margin: 0 auto;
+	width: 250px;
+	height: 70px;
+	background-color: #333;
+	}*/
+
+span {
+	color: #069;
+	}
+
+article.room1 {
+	max-width: 340px;
+	text-align: center;
+	margin: 0px 10px 8px 10px;
+	padding: 10px 0 10px 0;
+	background-color: #ADADAD;
+	box-shadow: 0px 0px 20px 0.8px #111;
+	}
+	
+article.room1functions {
+	max-width: 360px;
+	width: 100%;
+	}
+
+article.room1functions .room1, article.room1functions .rightgrid {
+	background-color: #333;
+	box-shadow: 0px 0px 20px 1px #111;
+	border-radius: 2px 2px 2px 2px;
+	}
+
+/*------.Raum Bereich------*/
+article.room1functions #room {
+	float: left;
+	margin: 15px 10px 20px 10px;
+	height: 212.5px;
+	width: 212.5px;
+	}
+
+article.room1functions #room span {
+	position: absolute;
+	margin: 10px 0 0 10px;
+	font-size: 20px;
+	color: #F60;
+	}
+
+article.room1functions #room #temperature {
+	padding: 77.25px 0 0 0;
+	text-align: center;
+	font-size: 40px;
+	color: #F60;
+	}
+
+article.room1functions #room #onoff, article.room1functions #room a {
+	padding: 50px 0 0 0;
+	text-align: center;
+	font-size: 22px;
+	color: #F60;
+	}
+
+
+/*------.Light1 Bereich------*/
+
+article.room1functions #light1 {
+	float: right;
+	margin: 15px 10px 10px 10px;
+	height: 101.25px;
+	width: 101.25px;
+	}
+
+article.room1functions #light1 span {
+	position: absolute;
+	margin: 10px 0 0 2px;
+	font-size: 14px;
+	color: #FF6;
+	}
+
+article.room1functions #light1 #light {
+	position: absolute;
+	width: 101.25px;
+	margin: 39.125px 0 0 0;
+	text-align: center;
+	font-size: 17px;
+	color: #FF6;
+	}
+
+
+/*------.Light2 Bereich------*/
+
+article.room1functions #light2 {
+	float: right;
+	margin: 0 10px 20px 10px;
+	height: 101.25px;
+	width: 101.25px;
+	}
+
+article.room1functions #light2 span {
+	position: absolute;
+	margin: 10px 0 0 2px;
+	font-size: 14px;
+	color: #FF6;
+	}
+
+article.room1functions #light2 #light {
+	position: absolute;
+	width: 101.25px;
+	margin: 39.125px 0 0 0;
+	text-align: center;
+	font-size: 17px;
+	color: #FF6;
+	}
+	
+/*------.Light3-6 Bereich------*/
+
+article.room1functions #light.room1 {
+	margin: 0 10px 10px 0;
+	}
+
+article.room1functions #light {
+	float: right;
+	height: 101.25px;
+	width: 101.25px;
+	}
+
+article.room1functions #light span {
+	position: absolute;
+	margin: 10px 0 0 2px;
+	font-size: 14px;
+	color: #FF6;
+	}
+
+article.room1functions #light #light {
+	position: absolute;
+	width: 101.25px;
+	margin: 39.125px 0 0 0;
+	text-align: center;
+	font-size: 17px;
+	color: #FF6;
+	}
+	
+article.room1functions #light.rightgrid {
+	margin: 0 26px 10px 10px;
+	}
+
+article.room1functions #light.rightgrid #spotify span, article.room1functions #light.rightgrid #spotify #light {
+	color:#81b71a;
+	}
+	
+/*article.room1functions table {
+	margin: 0 auto;
+	background-color: #ADADAD;
+	}
+
+
+article.room1functions table tr td{
+	text-align: center;
+	background-color: #B5B5B5;
+	}
+
+article.room1functions table tr td.room {
+	
+	height: 150px;
+	width: 150px;
+	}
+*/

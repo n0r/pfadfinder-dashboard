@@ -1,0 +1,144 @@
+
+
+/*Setting up fonts*/
+@font-face {
+    font-family: "Arvo-Regular";
+    src: url(../font/Arvo-Regular.ttf) format("truetype");
+}
+
+@font-face {
+    font-family: "Arvo-Bold";
+    src: url(../font/Arvo-Bold.ttf) format("truetype");
+}
+
+/* General Styling for both displays*/
+
+body {
+	font-family: "Arvo-Bold", Verdana;
+	background-color: #000;
+	margin: 0;
+	width: 1920px;
+	height: 1080px;
+
+}
+
+
+header p {
+	font-size: 6vw;
+	margin-bottom: 5vw;
+	margin: 0 0;
+	padding: 2.2vw 0 2vw 0;
+	width: fit-content;
+
+}
+
+#refresh {
+	/*display: none;*/
+}
+
+.smallnumbs {
+	position: relative;
+
+}
+
+h1 {
+	font-family: "Arvo-Bold", Verdana;
+	font-size: 22vw;
+	line-height: 22vw;
+	margin: 0.5vw 0 0 -0.5vw;
+	position: relative;
+}
+
+h2 {
+	position: relative;
+	font-family: "Arvo-Bold", Verdana;
+	font-size: 6vw;
+	margin: 0vw 0;
+}
+
+#left {
+	padding-left: 4vw;
+	max-width: 58.5vw;
+	float: left;
+	color: #fff;
+}
+
+#left .text {
+	width: 58.5vw;
+	margin-top: 2vw;
+}
+
+.text, .text2 {
+	font-size: 2vw;
+}
+
+#right {
+	width: 41vw;
+	height: 100vh;
+	background-color: #FFF;
+	position: absolute;
+	right: 0;
+	color: #000;
+}
+
+.m80 {
+	margin: 2vw 0 0 4vw;
+}
+
+/*Styling for kitchen Display with input field*/
+
+form {
+	
+}
+
+form input {
+	width: 30vw;
+	height: 4vw;
+	font-size: 2vw;
+	margin: 2vw 0 0 0;
+	border: 5px solid;
+	text-indent: 10px;
+
+}
+
+
+/*Styling for right information area*/
+
+#right .logo {
+	background: url(../img/logo.png);
+	height: 18vw;
+	width: auto;
+	background-repeat: no-repeat;
+	background-size: contain;
+}
+
+#right article .web::before {
+	background: url(../img/web.svg);
+}
+
+#right article .instagram::before {
+	background: url(../img/instagram.svg);
+}
+
+#right article .facebook::before {
+	background: url(../img/facebook.svg);
+}
+
+#right article .text, #right article .text2 {
+	margin-top: 1.5vw;
+}
+
+#right article .text::before {
+	content: '';
+	display: inline-block;
+	height: 2.9vw;
+	width: 2.9vw;
+	background-repeat: no-repeat;
+	background-size: contain;
+	margin: 0 1vw 0 0;
+}
+
+#right .text span {
+	position: relative;
+	top: -0.5vw !important;
+}
