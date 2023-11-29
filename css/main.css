@@ -112,6 +112,10 @@ form input {
 	background-size: contain;
 }
 
+#right article.sidecar {
+	margin-top: 4.1vw !important;
+}
+
 #right article .web::before {
 	background: url(../img/web.svg);
 }
@@ -122,6 +126,10 @@ form input {
 
 #right article .facebook::before {
 	background: url(../img/facebook.svg);
+}
+
+#right article .whatsapp::before {
+	background: url(../img/whatsapp.svg);
 }
 
 #right article .text, #right article .text2 {
