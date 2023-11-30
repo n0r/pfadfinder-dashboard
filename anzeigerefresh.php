@@ -9,16 +9,15 @@
 
 	<script src="js/jquery-latest.js"></script>
 
-<script type="text/javascript">
-//    setInterval("my_function();",5000); 
-//    function my_function(){
-//      $('#refresh').load("dataload.php" + ' #time');
-//    }
-	var auto_refresh = setInterval(
-	function () {
-	    $('#refresh').load('dataload.php');/*.fadeIn(1000)*/
-	}, 1000); // refresh every 10000 milliseconds
-
+	<script type="text/javascript">
+		//    setInterval("my_function();",5000); 
+		//    function my_function(){
+		//      $('#refresh').load("dataload.php" + ' #time');
+		//    }
+		var auto_refresh = setInterval(
+			function() {
+				$('#refresh').load('dataload.php'); /*.fadeIn(1000)*/
+			}, 1000); // refresh every 10000 milliseconds
 	</script>
 
 	<!--<script>
@@ -30,7 +29,7 @@ $(document).ready(function(){
 });
 </script>-->
 
-<title>Anzeigetafel</title>
+	<title>Anzeigetafel</title>
 </head>
 
 <body>
@@ -70,11 +69,11 @@ $(document).ready(function(){
 				if (toggle == 'a') {
 					document.getElementById("sidecar-infos").style.display = "none";
 					document.getElementById("sidecar-image").style.display = "block";
-					console.log(toggle);
+					toggle = 'b';
 				} else if (toggle == 'b') {
 					document.getElementById("sidecar-infos").style.display = "block";
 					document.getElementById("sidecar-image").style.display = "none";
-					console.log(toggle);
+					toggle = 'a';
 				}
 			}, 10000);
 	</script>
